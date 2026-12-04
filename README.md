@@ -1,112 +1,29 @@
 <div align="center">
 
-<img src="./assets/engineering-header.svg" width="100%" alt="Prajwal KR — Backend and AI Engineering" />
+# Prajwal KR
 
-<br/>
+Backend & AI Engineering
 
-[LinkedIn](https://linkedin.com/in/prajwal-kr-012p) &nbsp; / &nbsp; [Email](mailto:prajwalkr1227@gmail.com) &nbsp; / &nbsp; [Explore repositories](https://github.com/Prajwal-KR-12?tab=repositories)
-
-</div>
-
-## Building at the intersection of software and AI
-
-I'm an engineering graduate focused on backend services, intelligent applications and the architecture that connects them. At **BrainReef**, I support platform maintenance, functional validation and technical assessment workflows. My independent projects explore retrieval systems, APIs and reliable software design.
-
-<br/>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**01 — BACKEND SYSTEMS**
-
-REST APIs, authentication, authorization and asynchronous processing.
-
-**02 — SYSTEM ARCHITECTURE**
-
-Microservices, API gateways, rate limiting, circuit breakers and load balancing.
-
-</td>
-<td width="50%" valign="top">
-
-**03 — AI ENGINEERING**
-
-Hybrid RAG, LLM integration and MCP fundamentals.
-
-**04 — COMPUTER SCIENCE**
-
-Computer networks, data structures, algorithms and object-oriented programming.
-
-</td>
-</tr>
-</table>
-
-<sub>Engineering focus and technical knowledge — not a claim of production expertise in every topic.</sub>
-
-## Selected work
-
-<table>
-<tr>
-<td width="100%" colspan="2">
-
-<sub>01 / FEATURED PROJECT · INFORMATION RETRIEVAL</sub>
-
-### [Enterprise Hybrid RAG Search Engine ↗](https://github.com/Prajwal-KR-12/RAG-Search-Engine)
-
-Exploring local, evidence-grounded AI search. The documented implementation baseline includes a FastAPI generation endpoint, Ollama integration, automated checks and a generation benchmark. The broader design covers permission-aware retrieval, BM25, embeddings, rank fusion and citations.
-
-`Python` &nbsp; `FastAPI` &nbsp; `Ollama` &nbsp; `Hybrid retrieval`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<sub>02 / APPLICATION ARCHITECTURE</sub>
-
-### [AI Expense Tracker ↗](https://github.com/Prajwal-KR-12/Expense_Tracker)
-
-Financial management application with a documented multi-agent design for expenses, analytics and budgeting.
-
-`Backend APIs` &nbsp; `Modular design`
-
-</td>
-<td width="50%" valign="top">
-
-<sub>03 / WEB APPLICATION</sub>
-
-### [Quiz Application ↗](https://github.com/Prajwal-KR-12/Quiz)
-
-Interactive assessment application exploring question workflows, scoring and frontend-backend integration.
-
-`Web development` &nbsp; `Assessment workflows`
-
-</td>
-</tr>
-</table>
-
-## Technical toolkit
-
-<p>
-<img alt="Python" src="https://img.shields.io/badge/Python-213a4d?style=flat-square&logo=python&logoColor=a9d8ff" />
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-343a40?style=flat-square&logo=javascript&logoColor=f7df1e" />
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-183e3c?style=flat-square&logo=fastapi&logoColor=8ce1ce" />
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-243d35?style=flat-square&logo=nodedotjs&logoColor=9ed6ae" />
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-303843?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img alt="Ollama" src="https://img.shields.io/badge/Ollama-303843?style=flat-square&logo=ollama&logoColor=white" />
-<img alt="Git" src="https://img.shields.io/badge/Git-40332f?style=flat-square&logo=git&logoColor=ff947a" />
-</p>
-
-**How I work:** Understand the architecture → build in small steps → validate behavior and security boundaries → refine through testing and feedback.
-
-**Currently exploring:** Secure MCP integration, retrieval quality, backend performance and resilient services.
-
----
-
-<div align="center">
-
-**Open to full-time software, backend and AI engineering opportunities.**
-
-[Get in touch](mailto:prajwalkr1227@gmail.com) · [LinkedIn](https://linkedin.com/in/prajwal-kr-012p)
+[LinkedIn](https://linkedin.com/in/prajwal-kr-012p) · [Email](mailto:prajwalkr1227@gmail.com)
 
 </div>
+
+## Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-806B13?style=flat-square&logo=javascript&logoColor=white)
+
+## Backend
+
+![FastAPI](https://img.shields.io/badge/FastAPI-008C83?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=nodedotjs&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-30363D?style=flat-square&logo=nextdotjs&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-30363D?style=flat-square&logo=fastapi&logoColor=white)
+
+## AI & ML
+
+![RAG](https://img.shields.io/badge/RAG-355C7D?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-355C7D?style=flat-square) ![LLMs](https://img.shields.io/badge/LLMs-355C7D?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-30363D?style=flat-square&logo=ollama&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-B75C13?style=flat-square&logo=tensorflow&logoColor=white) ![TinyML](https://img.shields.io/badge/TinyML-30363D?style=flat-square)
+
+## Fundamentals
+
+![System Design](https://img.shields.io/badge/System%20Design-30363D?style=flat-square) ![Computer Networks](https://img.shields.io/badge/Computer%20Networks-30363D?style=flat-square) ![Microservices](https://img.shields.io/badge/Microservices-30363D?style=flat-square) ![API Gateways](https://img.shields.io/badge/API%20Gateways-30363D?style=flat-square) ![Rate Limiting](https://img.shields.io/badge/Rate%20Limiting-30363D?style=flat-square) ![Circuit Breakers](https://img.shields.io/badge/Circuit%20Breakers-30363D?style=flat-square) ![OOP](https://img.shields.io/badge/OOP-30363D?style=flat-square) ![DSA](https://img.shields.io/badge/DSA-30363D?style=flat-square)
+
+## Tools
+
+![Git](https://img.shields.io/badge/Git-C34832?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-0069A8?style=flat-square&logo=visualstudiocode&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-30363D?style=flat-square&logo=openai&logoColor=white)
