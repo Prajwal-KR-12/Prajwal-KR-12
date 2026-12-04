@@ -1,96 +1,112 @@
 <div align="center">
 
-# Prajwal KR
+<img src="./assets/engineering-header.svg" width="100%" alt="Prajwal KR — Backend and AI Engineering" />
 
-### Backend Engineering · AI Engineering · System Design
+<br/>
 
-Building reliable software and exploring intelligent systems.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/prajwal-kr-012p)
-[![Email](https://img.shields.io/badge/Email-Contact-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:prajwalkr1227@gmail.com)
-![Open to work](https://img.shields.io/badge/Open%20to-Full--time%20roles-238636?style=flat-square)
+[LinkedIn](https://linkedin.com/in/prajwal-kr-012p) &nbsp; / &nbsp; [Email](mailto:prajwalkr1227@gmail.com) &nbsp; / &nbsp; [Explore repositories](https://github.com/Prajwal-KR-12?tab=repositories)
 
 </div>
 
-## About
+## Building at the intersection of software and AI
 
-I'm a 2026 Electronics and Telecommunication Engineering graduate focused on backend development and AI-powered applications.
+I'm an engineering graduate focused on backend services, intelligent applications and the architecture that connects them. At **BrainReef**, I support platform maintenance, functional validation and technical assessment workflows. My independent projects explore retrieval systems, APIs and reliable software design.
 
-At BrainReef, I support platform maintenance, functional validation and technical assessment workflows. Independently, I build projects to explore retrieval systems, backend APIs and reliable application architecture.
+<br/>
 
-## Engineering focus
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Area | Technical interests and knowledge |
-| --- | --- |
-| Backend | REST APIs, authentication, authorization, asynchronous processing |
-| System design | Microservices, API gateways, rate limiting, circuit breakers, load balancing |
-| AI engineering | Hybrid RAG, LLM integration, MCP fundamentals |
-| Computer science | Computer networks, data structures, algorithms, OOP |
+**01 — BACKEND SYSTEMS**
 
-## Technology stack
+REST APIs, authentication, authorization and asynchronous processing.
 
-**Programming**
+**02 — SYSTEM ARCHITECTURE**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+Microservices, API gateways, rate limiting, circuit breakers and load balancing.
 
-**Backend & web projects**
+</td>
+<td width="50%" valign="top">
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-171717?style=flat-square&logo=nextdotjs&logoColor=white)
+**03 — AI ENGINEERING**
 
-**AI & development tools**
+Hybrid RAG, LLM integration and MCP fundamentals.
 
-![Ollama](https://img.shields.io/badge/Ollama-334155?style=flat-square)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white)
+**04 — COMPUTER SCIENCE**
 
-## Selected projects
+Computer networks, data structures, algorithms and object-oriented programming.
 
-### 01 · [Enterprise Hybrid RAG Search Engine](https://github.com/Prajwal-KR-12/RAG-Search-Engine)
+</td>
+</tr>
+</table>
 
-A local AI search project exploring permission-aware document retrieval and evidence-grounded LLM responses. The documented baseline includes a FastAPI generation endpoint, Ollama integration, automated checks and a generation benchmark. The project design covers document ingestion, BM25, vector retrieval, rank fusion, reranking and citation validation.
+<sub>Engineering focus and technical knowledge — not a claim of production expertise in every topic.</sub>
 
-**Focus:** Python · FastAPI · Ollama · Information retrieval
+## Selected work
 
-### 02 · [AI Expense Tracker](https://github.com/Prajwal-KR-12/Expense_Tracker)
+<table>
+<tr>
+<td width="100%" colspan="2">
 
-A financial management application project with a documented multi-agent design for expense tracking, budgeting, analytics and data management.
+<sub>01 / FEATURED PROJECT · INFORMATION RETRIEVAL</sub>
 
-**Focus:** Backend APIs · Modular architecture · AI application design
+### [Enterprise Hybrid RAG Search Engine ↗](https://github.com/Prajwal-KR-12/RAG-Search-Engine)
 
-### 03 · [Quiz Application](https://github.com/Prajwal-KR-12/Quiz)
+Exploring local, evidence-grounded AI search. The documented implementation baseline includes a FastAPI generation endpoint, Ollama integration, automated checks and a generation benchmark. The broader design covers permission-aware retrieval, BM25, embeddings, rank fusion and citations.
 
-An interactive assessment application exploring frontend and backend integration, question workflows and scoring.
+`Python` &nbsp; `FastAPI` &nbsp; `Ollama` &nbsp; `Hybrid retrieval`
 
-**Focus:** Web application development · Assessment workflows
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## Engineering approach
+<sub>02 / APPLICATION ARCHITECTURE</sub>
 
-- Understand requirements and design before implementation.
-- Validate API behavior, input handling and authorization boundaries.
-- Use functional tests and failure scenarios to assess changes.
-- Improve solutions through feedback, documentation and practical experiments.
+### [AI Expense Tracker ↗](https://github.com/Prajwal-KR-12/Expense_Tracker)
 
-## Currently exploring
+Financial management application with a documented multi-agent design for expenses, analytics and budgeting.
 
-Secure MCP tool integration, advanced retrieval techniques, backend performance and resilient service architecture.
+`Backend APIs` &nbsp; `Modular design`
 
-## GitHub activity
+</td>
+<td width="50%" valign="top">
 
-<div align="center">
+<sub>03 / WEB APPLICATION</sub>
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=Prajwal-KR-12&show_icons=true&theme=transparent&hide_border=true&hide_rank=true)
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Prajwal-KR-12&layout=compact&theme=transparent&hide_border=true)
+### [Quiz Application ↗](https://github.com/Prajwal-KR-12/Quiz)
 
-</div>
+Interactive assessment application exploring question workflows, scoring and frontend-backend integration.
+
+`Web development` &nbsp; `Assessment workflows`
+
+</td>
+</tr>
+</table>
+
+## Technical toolkit
+
+<p>
+<img alt="Python" src="https://img.shields.io/badge/Python-213a4d?style=flat-square&logo=python&logoColor=a9d8ff" />
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-343a40?style=flat-square&logo=javascript&logoColor=f7df1e" />
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-183e3c?style=flat-square&logo=fastapi&logoColor=8ce1ce" />
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-243d35?style=flat-square&logo=nodedotjs&logoColor=9ed6ae" />
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-303843?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img alt="Ollama" src="https://img.shields.io/badge/Ollama-303843?style=flat-square&logo=ollama&logoColor=white" />
+<img alt="Git" src="https://img.shields.io/badge/Git-40332f?style=flat-square&logo=git&logoColor=ff947a" />
+</p>
+
+**How I work:** Understand the architecture → build in small steps → validate behavior and security boundaries → refine through testing and feedback.
+
+**Currently exploring:** Secure MCP integration, retrieval quality, backend performance and resilient services.
 
 ---
 
 <div align="center">
 
-**Open to full-time Backend, Software and AI Engineering opportunities.**
+**Open to full-time software, backend and AI engineering opportunities.**
+
+[Get in touch](mailto:prajwalkr1227@gmail.com) · [LinkedIn](https://linkedin.com/in/prajwal-kr-012p)
 
 </div>
