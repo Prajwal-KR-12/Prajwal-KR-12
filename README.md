@@ -1,10 +1,19 @@
 <div align="center">
 
-# Prajwal KR
+<h1>Prajwal KR</h1>
 
-Backend & AI Engineering
+<strong>Backend &amp; AI Engineering</strong>
 
-[LinkedIn](https://linkedin.com/in/prajwal-kr-012p) · [Email](mailto:prajwalkr1227@gmail.com)
+<sub>Software Development &nbsp; / &nbsp; System Design &nbsp; / &nbsp; Intelligent Applications</sub>
+
+<br/><br/>
+
+<a href="https://linkedin.com/in/prajwal-kr-012p"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/></a>
+<a href="mailto:prajwalkr1227@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-30363D?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a>
+
+<br/>
+
+<sub>● &nbsp; Open to full-time engineering opportunities</sub>
 
 </div>
 
