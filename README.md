@@ -1,19 +1,96 @@
-# 💫 About Me:
-👋 Hi, I’m Prajwal KR<br>🎓 Electronics & Telecommunication Engineering Student (BE)<br>📍 Shivamogga, Karnataka, India<br>💻 Python Developer | Embedded Systems | IoT | Full-Stack (Learning) | AI-Assisted Applications<br><br>I am an engineering student with strong interest in Python development, embedded systems, and intelligent applications. Alongside my core electronics background, I am actively learning full-stack web development to build end-to-end applications that combine frontend interfaces, backend logic, and databases.
+<div align="center">
 
+# Prajwal KR
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/prajwal-kr-012p) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:prajwalkr1227@gmail.com) 
+### Backend Engineering · AI Engineering · System Design
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=plastic&logo=render&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=plastic&logo=angularjs&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=plastic&logo=nVIDIA&logoColor=green) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=plastic&logo=nodemon&logoColor=%BBDEAD) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=plastic&logo=adobe%20photoshop&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Prajwal-KR-12&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Prajwal-KR-12&theme=github_dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Prajwal-KR-12&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Building reliable software and exploring intelligent systems.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/prajwal-kr-012p)
+[![Email](https://img.shields.io/badge/Email-Contact-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:prajwalkr1227@gmail.com)
+![Open to work](https://img.shields.io/badge/Open%20to-Full--time%20roles-238636?style=flat-square)
+
+</div>
+
+## About
+
+I'm a 2026 Electronics and Telecommunication Engineering graduate focused on backend development and AI-powered applications.
+
+At BrainReef, I support platform maintenance, functional validation and technical assessment workflows. Independently, I build projects to explore retrieval systems, backend APIs and reliable application architecture.
+
+## Engineering focus
+
+| Area | Technical interests and knowledge |
+| --- | --- |
+| Backend | REST APIs, authentication, authorization, asynchronous processing |
+| System design | Microservices, API gateways, rate limiting, circuit breakers, load balancing |
+| AI engineering | Hybrid RAG, LLM integration, MCP fundamentals |
+| Computer science | Computer networks, data structures, algorithms, OOP |
+
+## Technology stack
+
+**Programming**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Backend & web projects**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-171717?style=flat-square&logo=nextdotjs&logoColor=white)
+
+**AI & development tools**
+
+![Ollama](https://img.shields.io/badge/Ollama-334155?style=flat-square)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white)
+
+## Selected projects
+
+### 01 · [Enterprise Hybrid RAG Search Engine](https://github.com/Prajwal-KR-12/RAG-Search-Engine)
+
+A local AI search project exploring permission-aware document retrieval and evidence-grounded LLM responses. The documented baseline includes a FastAPI generation endpoint, Ollama integration, automated checks and a generation benchmark. The project design covers document ingestion, BM25, vector retrieval, rank fusion, reranking and citation validation.
+
+**Focus:** Python · FastAPI · Ollama · Information retrieval
+
+### 02 · [AI Expense Tracker](https://github.com/Prajwal-KR-12/Expense_Tracker)
+
+A financial management application project with a documented multi-agent design for expense tracking, budgeting, analytics and data management.
+
+**Focus:** Backend APIs · Modular architecture · AI application design
+
+### 03 · [Quiz Application](https://github.com/Prajwal-KR-12/Quiz)
+
+An interactive assessment application exploring frontend and backend integration, question workflows and scoring.
+
+**Focus:** Web application development · Assessment workflows
+
+## Engineering approach
+
+- Understand requirements and design before implementation.
+- Validate API behavior, input handling and authorization boundaries.
+- Use functional tests and failure scenarios to assess changes.
+- Improve solutions through feedback, documentation and practical experiments.
+
+## Currently exploring
+
+Secure MCP tool integration, advanced retrieval techniques, backend performance and resilient service architecture.
+
+## GitHub activity
+
+<div align="center">
+
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=Prajwal-KR-12&show_icons=true&theme=transparent&hide_border=true&hide_rank=true)
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Prajwal-KR-12&layout=compact&theme=transparent&hide_border=true)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Prajwal-KR-12&icon=0&color=12)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
 
+**Open to full-time Backend, Software and AI Engineering opportunities.**
+
+</div>
